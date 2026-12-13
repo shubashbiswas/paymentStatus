@@ -1,0 +1,780 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: OJS Payment Status Plugin 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-21 00:00+0000\n"
+"PO-Revision-Date: 2026-08-21 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.paymentStatus.displayName"
+msgstr "Payment Status Plugin"
+
+msgid "plugins.generic.paymentStatus.description"
+msgstr "Allows authors to view pending, paid, and waived payment statuses and pay submission fees directly from their dashboard."
+
+msgid "plugins.generic.paymentStatus.pageTitle"
+msgstr "Payment Status"
+
+msgid "plugins.generic.paymentStatus.paid"
+msgstr "Paid"
+
+msgid "plugins.generic.paymentStatus.pending"
+msgstr "Pending"
+
+msgid "plugins.generic.paymentStatus.waived"
+msgstr "Waived"
+
+msgid "plugins.generic.paymentStatus.payNow"
+msgstr "Pay Now"
+
+msgid "plugins.generic.paymentStatus.dashboardTitle"
+msgstr "Author Payment Dashboard"
+
+msgid "plugins.generic.paymentStatus.dashboardDescription"
+msgstr "Track your submission fee payments, view active fee statuses, and complete outstanding payments securely."
+
+msgid "plugins.generic.paymentStatus.paidPayments"
+msgstr "Paid Payments"
+
+msgid "plugins.generic.paymentStatus.pendingFees"
+msgstr "Pending Fees"
+
+msgid "plugins.generic.paymentStatus.waivedFees"
+msgstr "Waived Fees"
+
+msgid "plugins.generic.paymentStatus.totalAmountPaid"
+msgstr "Total Amount Paid"
+
+msgid "plugins.generic.paymentStatus.all"
+msgstr "All"
+
+msgid "plugins.generic.paymentStatus.submission"
+msgstr "Submission"
+
+msgid "plugins.generic.paymentStatus.feeType"
+msgstr "Fee Type"
+
+msgid "plugins.generic.paymentStatus.amount"
+msgstr "Amount"
+
+msgid "plugins.generic.paymentStatus.status"
+msgstr "Status"
+
+msgid "plugins.generic.paymentStatus.date"
+msgstr "Date"
+
+msgid "plugins.generic.paymentStatus.action"
+msgstr "Action"
+
+msgid "plugins.generic.paymentStatus.pendingPayment"
+msgstr "Pending Payment"
+
+msgid "plugins.generic.paymentStatus.completed"
+msgstr "Completed"
+
+msgid "plugins.generic.paymentStatus.feeWaived"
+msgstr "Fee Waived"
+
+msgid "plugins.generic.paymentStatus.noPaymentRecords"
+msgstr "No Payment Records Found"
+
+msgid "plugins.generic.paymentStatus.noPaymentRecordsDescription"
+msgstr "You currently do not have any pending, paid, or waived submission fee records associated with your account."
+
+msgid "plugins.generic.paymentStatus.manualPaymentDetails"
+msgstr "Manual Payment Details"
+
+msgid "plugins.generic.paymentStatus.paymentGuidelines"
+msgstr "Payment Methods & Guidelines"
+
+msgid "plugins.generic.paymentStatus.availablePaymentMethods"
+msgstr "Available Payment Methods"
+
+msgid "plugins.generic.paymentStatus.bankTransfer"
+msgstr "Bank Transfer"
+
+msgid "plugins.generic.paymentStatus.onlinePayment"
+msgstr "Online Payment"
+
+msgid "plugins.generic.paymentStatus.internationalTransfer"
+msgstr "International Transfer"
+
+msgid "plugins.generic.paymentStatus.paymentMethodsDetails"
+msgstr "Use the payment details configured by the journal for the selected method. Another person or organization may pay on your behalf. Include the submission ID and transaction reference with your proof of payment."
+
+msgid "plugins.generic.paymentStatus.bankTransferDetails"
+msgstr "Use the bank account and transfer instructions provided by the journal."
+
+msgid "plugins.generic.paymentStatus.onlinePaymentDetails"
+msgstr "Use this Pay or Share button URL to share your payment link with another person or organization that is paying on your behalf."
+
+msgid "plugins.generic.paymentStatus.internationalTransferDetails"
+msgstr "Contact the journal for international transfer instructions, fees, currency requirements, and the correct recipient details."
+
+msgid "plugins.generic.paymentStatus.paySecurelyWithPayPal"
+msgstr "Pay securely with PayPal"
+
+msgid "plugins.generic.paymentStatus.payPalCardsAlt"
+msgstr "PayPal supported cards"
+
+msgid "plugins.generic.paymentStatus.openPayPal"
+msgstr "Pay or Share"
+
+msgid "plugins.generic.paymentStatus.internationalProviders"
+msgstr "Western Union, MoneyGram, Ria"
+
+msgid "plugins.generic.paymentStatus.name"
+msgstr "Name"
+
+msgid "plugins.generic.paymentStatus.accountName"
+msgstr "Account Name"
+
+msgid "plugins.generic.paymentStatus.bankName"
+msgstr "Bank Name"
+
+msgid "plugins.generic.paymentStatus.branchName"
+msgstr "Branch Name"
+
+msgid "plugins.generic.paymentStatus.accountNumber"
+msgstr "Account Number"
+
+msgid "plugins.generic.paymentStatus.swiftCode"
+msgstr "BIC/Swift"
+
+msgid "plugins.generic.paymentStatus.address"
+msgstr "Address"
+
+msgid "plugins.generic.paymentStatus.contactNumber"
+msgstr "Contact Number"
+
+msgid "plugins.generic.paymentStatus.country"
+msgstr "Country"
+
+msgid "plugins.generic.paymentStatus.paymentGuideline"
+msgstr "Use the payment details configured by the journal for the selected method. Another person or organization may pay on your behalf. Include the submission ID and transaction reference with your proof of payment."
+
+msgid "plugins.generic.paymentStatus.proofLabel"
+msgstr "Proof of payment for Manual Payments"
+
+msgid "plugins.generic.paymentStatus.submitProof"
+msgstr "Send Proof"
+
+msgid "plugins.generic.paymentStatus.proofSectionTitle"
+msgstr "Submit Proof of Payment"
+
+msgid "plugins.generic.paymentStatus.proofSectionDescription"
+msgstr "Upload proof for a pending payment. Accepted formats are PDF, JPG, and PNG files up to 10 MB."
+
+msgid "plugins.generic.paymentStatus.tabRecords"
+msgstr "Payment Records"
+
+msgid "plugins.generic.paymentStatus.tabGuidelines"
+msgstr "Payment Methods & Guidelines"
+
+msgid "plugins.generic.paymentStatus.overviewHeading"
+msgstr "Payment Overview"
+
+msgid "plugins.generic.paymentStatus.overviewNote"
+msgstr "Select a status tile or legend item below to filter your payment records."
+
+msgid "plugins.generic.paymentStatus.allRecords"
+msgstr "All Records"
+
+msgid "plugins.generic.paymentStatus.statusDistributionHeading"
+msgstr "Status Breakdown"
+
+msgid "plugins.generic.paymentStatus.statusDistributionDescription"
+msgstr "Distribution across pending, paid, and waived fees. Click any segment to toggle filtering."
+
+msgid "plugins.generic.paymentStatus.clearStatusFilter"
+msgstr "Clear status filter"
+
+msgid "plugins.generic.paymentStatus.searchPlaceholder"
+msgstr "Search by submission ID, title, or fee type"
+
+msgid "plugins.generic.paymentStatus.recordsCount"
+msgstr "{$n} records"
+
+msgid "plugins.generic.paymentStatus.pageOf"
+msgstr "Page {$page} of {$lastPage}"
+
+msgid "plugins.generic.paymentStatus.filtersClear"
+msgstr "Clear filters"
+
+msgid "plugins.generic.paymentStatus.activeFilters"
+msgstr "Active filters"
+
+msgid "plugins.generic.paymentStatus.manualInstructionsHeading"
+msgstr "Journal Manual Payment Instructions"
+
+msgid "plugins.generic.paymentStatus.feeType.submission"
+msgstr "Submission Fee"
+
+msgid "plugins.generic.paymentStatus.feeType.publication"
+msgstr "Publication Fee (APC)"
+
+msgid "plugins.generic.paymentStatus.feeType.fastTrack"
+msgstr "Fast-Track Review Fee"
+
+msgid "plugins.generic.paymentStatus.author"
+msgstr "Author"
+
+msgid "plugins.generic.paymentStatus.currency"
+msgstr "Currency"
+
+msgid "plugins.generic.paymentStatus.allFeeTypes"
+msgstr "All Fee Types"
+
+msgid "plugins.generic.paymentStatus.proofSubmitted"
+msgstr "Proof Submitted"
+
+msgid "plugins.generic.paymentStatus.proofInvalidFile"
+msgstr "Please upload a valid PDF, JPG, or PNG file up to 10 MB."
+
+msgid "plugins.generic.paymentStatus.proofUploadFailed"
+msgstr "Could not process the uploaded proof file. Please try again."
+
+msgid "plugins.generic.paymentStatus.proofNoRecipients"
+msgstr "No payment notification recipients are configured for this journal."
+
+msgid "plugins.generic.paymentStatus.proofEmailFallbackSubject"
+msgstr "Manual payment proof uploaded for submission #{$submissionId}"
+
+msgid "plugins.generic.paymentStatus.proofEmailFallbackBody"
+msgstr "A manual payment proof was uploaded by {$userName} for submission #{$submissionId}. See the attached file."
+
+msgid "plugins.generic.paymentStatus.proofSubmittedSuccess"
+msgstr "Your payment proof has been sent to the journal office."
+
+msgid "plugins.generic.paymentStatus.proofSendFailed"
+msgstr "The proof file was uploaded, but sending the notification email failed. Please check journal email settings."
+
+msgid "plugins.generic.paymentStatus.error.invalidRequest"
+msgstr "Invalid or expired request. Please refresh the page and try again."
+
+msgid "plugins.generic.paymentStatus.error.accessDenied"
+msgstr "You do not have permission to perform this action on that submission."
+
+msgid "plugins.generic.paymentStatus.error.paymentUnavailable"
+msgstr "Online payment is not currently configured or enabled for this fee."
+
+msgid "plugins.generic.paymentStatus.scopeMine"
+msgstr "My Author Payments"
+
+msgid "plugins.generic.paymentStatus.scopeJournal"
+msgstr "All Journal Payments"
+
+msgid "plugins.generic.paymentStatus.generatedAt"
+msgstr "Generated {$date}"
+
+msgid "plugins.generic.paymentStatus.export"
+msgstr "Export"
+
+msgid "plugins.generic.paymentStatus.exportTitle"
+msgstr "Export current view"
+
+msgid "plugins.generic.paymentStatus.exportFormat"
+msgstr "Format"
+
+msgid "plugins.generic.paymentStatus.export.csv"
+msgstr "CSV (.csv)"
+
+msgid "plugins.generic.paymentStatus.export.xlsx"
+msgstr "Excel (.xlsx)"
+
+msgid "plugins.generic.paymentStatus.download"
+msgstr "Download"
+
+msgid "plugins.generic.paymentStatus.loadError"
+msgstr "Could not load payment records."
+
+msgid "plugins.generic.paymentStatus.retry"
+msgstr "Retry"
+
+msgid "plugins.generic.paymentStatus.openSubmission"
+msgstr "Open submission #{$id}"
+
+msgid "plugins.generic.paymentStatus.noPaymentMethodConfigured"
+msgstr "No details have been configured for this payment method."
+
+msgid "plugins.generic.paymentStatus.settings.description"
+msgstr "Configure the manual payment account details and online payment link displayed on the Payment Status page for this journal. Leave any section blank to omit it."
+
+msgid "plugins.generic.paymentStatus.settings.paypalUrl"
+msgstr "PayPal / Online Payment URL"
+
+msgid "plugins.generic.paymentStatus.settings.invalidPaypalUrl"
+msgstr "Please enter a valid http:// or https:// URL for the online payment link."
+
+msgid "plugins.generic.paymentStatus.settings.workflowTitle"
+msgstr "Workflow & Access"
+
+msgid "plugins.generic.paymentStatus.settings.overdueDays"
+msgstr "Overdue threshold (days pending)"
+
+msgid "plugins.generic.paymentStatus.settings.enableWaiverRequests"
+msgstr "Allow authors to submit fee waiver requests on pending payments"
+
+msgid "plugins.generic.paymentStatus.settings.allowSubEditorAccess"
+msgstr "Allow Section / Sub Editors to access the Payment Status journal view"
+
+msgid "plugins.generic.paymentStatus.tabAnalytics"
+msgstr "Revenue & Analytics"
+
+msgid "plugins.generic.paymentStatus.filtersShow"
+msgstr "Show Filters"
+
+msgid "plugins.generic.paymentStatus.filtersHide"
+msgstr "Hide Filters"
+
+msgid "plugins.generic.paymentStatus.filtersApply"
+msgstr "Apply Filters"
+
+msgid "plugins.generic.paymentStatus.dateFrom"
+msgstr "Date from"
+
+msgid "plugins.generic.paymentStatus.dateTo"
+msgstr "Date to"
+
+msgid "plugins.generic.paymentStatus.overdueOnly"
+msgstr "Overdue only"
+
+msgid "plugins.generic.paymentStatus.overdueLabel"
+msgstr "Overdue ({$days}+ d)"
+
+msgid "plugins.generic.paymentStatus.allMethods"
+msgstr "All Payment Methods"
+
+msgid "plugins.generic.paymentStatus.allCurrencies"
+msgstr "All Currencies"
+
+msgid "plugins.generic.paymentStatus.paymentMethod"
+msgstr "Payment Method"
+
+msgid "plugins.generic.paymentStatus.pendingDays"
+msgstr "Days Pending"
+
+msgid "plugins.generic.paymentStatus.daysPending"
+msgstr "{$days}d pending"
+
+msgid "plugins.generic.paymentStatus.proof.payerName"
+msgstr "Payer Name (optional)"
+
+msgid "plugins.generic.paymentStatus.proof.transactionRef"
+msgstr "Transaction Reference (optional)"
+
+msgid "plugins.generic.paymentStatus.proof.paymentDate"
+msgstr "Payment Date (optional)"
+
+msgid "plugins.generic.paymentStatus.proof.viewFile"
+msgstr "View Proof"
+
+msgid "plugins.generic.paymentStatus.proof.verify"
+msgstr "Verify Proof"
+
+msgid "plugins.generic.paymentStatus.proof.reject"
+msgstr "Reject Proof"
+
+msgid "plugins.generic.paymentStatus.proof.reviewerNote"
+msgstr "Reviewer Note"
+
+msgid "plugins.generic.paymentStatus.proofStatus.pending_review"
+msgstr "Pending Review"
+
+msgid "plugins.generic.paymentStatus.proofStatus.verified"
+msgstr "Verified"
+
+msgid "plugins.generic.paymentStatus.proofStatus.rejected"
+msgstr "Rejected"
+
+msgid "plugins.generic.paymentStatus.proofSavedEmailFailed"
+msgstr "Your proof file was saved, but sending the notification email failed."
+
+msgid "plugins.generic.paymentStatus.proofFileMissing"
+msgstr "The proof file could not be found on the server."
+
+msgid "plugins.generic.paymentStatus.proofReviewedSuccess"
+msgstr "Proof review status updated."
+
+msgid "plugins.generic.paymentStatus.manager.confirmPaid"
+msgstr "Mark Paid"
+
+msgid "plugins.generic.paymentStatus.manager.waiveFee"
+msgstr "Waive Fee"
+
+msgid "plugins.generic.paymentStatus.manager.removeWaiver"
+msgstr "Remove Waiver"
+
+msgid "plugins.generic.paymentStatus.manager.sendReminder"
+msgstr "Send Reminder"
+
+msgid "plugins.generic.paymentStatus.manager.confirmPaidPrompt"
+msgstr "Mark this queued fee as PAID (manual confirmation)?"
+
+msgid "plugins.generic.paymentStatus.manager.rejectNotePrompt"
+msgstr "Optional note for rejecting this proof (sent to the author):"
+
+msgid "plugins.generic.paymentStatus.confirmPaymentSuccess"
+msgstr "Payment marked as paid."
+
+msgid "plugins.generic.paymentStatus.waiverAppliedSuccess"
+msgstr "Fee marked as waived."
+
+msgid "plugins.generic.paymentStatus.waiverRemovedSuccess"
+msgstr "Fee waiver removed."
+
+msgid "plugins.generic.paymentStatus.reminderSentSuccess"
+msgstr "Payment reminder sent to author."
+
+msgid "plugins.generic.paymentStatus.waiver.requestButton"
+msgstr "Request Waiver"
+
+msgid "plugins.generic.paymentStatus.waiver.reasonPrompt"
+msgstr "Enter your reason for requesting a fee waiver:"
+
+msgid "plugins.generic.paymentStatus.waiverReasonRequired"
+msgstr "Please enter a reason for your fee waiver request."
+
+msgid "plugins.generic.paymentStatus.waiverRequestSent"
+msgstr "Your fee waiver request has been sent to the journal office."
+
+msgid "plugins.generic.paymentStatus.error.noAuthorsFound"
+msgstr "No author email addresses were found for this submission."
+
+msgid "plugins.generic.paymentStatus.error.emailFailed"
+msgstr "Could not send email. Please check the journal email configuration."
+
+msgid "plugins.generic.paymentStatus.email.proofReviewedSubject"
+msgstr "Payment proof {$status} for submission #{$submissionId}"
+
+msgid "plugins.generic.paymentStatus.email.proofReviewedBody"
+msgstr "Your uploaded payment proof for submission #{$submissionId} has been marked as: {$status}."
+
+msgid "plugins.generic.paymentStatus.email.reminderSubject"
+msgstr "Payment reminder for submission #{$submissionId} — {$journalName}"
+
+msgid "plugins.generic.paymentStatus.email.reminderBody"
+msgstr "This is a reminder regarding your pending {$feeType} ({$amount}) for submission #{$submissionId} ({$title}). You can review and complete the payment from your Payment Status page:"
+
+msgid "plugins.generic.paymentStatus.email.waiverRequestSubject"
+msgstr "Fee waiver request for submission #{$submissionId}"
+
+msgid "plugins.generic.paymentStatus.email.waiverRequestBody"
+msgstr "{$userName} ({$userEmail}) requested a fee waiver for {$feeType} on submission #{$submissionId}:"
+
+msgid "plugins.generic.paymentStatus.receipt.title"
+msgstr "Official Payment Receipt"
+
+msgid "plugins.generic.paymentStatus.receipt.waiverTitle"
+msgstr "Fee Waiver Confirmation"
+
+msgid "plugins.generic.paymentStatus.invoice.title"
+msgstr "Pro-Forma Invoice"
+
+msgid "plugins.generic.paymentStatus.receipt.reference"
+msgstr "Reference Number"
+
+msgid "plugins.generic.paymentStatus.receipt.printPdf"
+msgstr "Print / Save as PDF"
+
+msgid "plugins.generic.paymentStatus.receipt.openReceipt"
+msgstr "PDF Receipt"
+
+msgid "plugins.generic.paymentStatus.receipt.openInvoice"
+msgstr "PDF Invoice"
+
+msgid "plugins.generic.paymentStatus.pdf.paidInFull"
+msgstr "Paid in Full"
+
+msgid "plugins.generic.paymentStatus.pdf.paymentDue"
+msgstr "Payment Due"
+
+msgid "plugins.generic.paymentStatus.pdf.paymentOverdue"
+msgstr "Overdue"
+
+msgid "plugins.generic.paymentStatus.pdf.billedTo"
+msgstr "Billed To"
+
+msgid "plugins.generic.paymentStatus.pdf.receivedFrom"
+msgstr "Received From"
+
+msgid "plugins.generic.paymentStatus.pdf.correspondingAuthor"
+msgstr "Corresponding Author"
+
+msgid "plugins.generic.paymentStatus.pdf.invoiceNumber"
+msgstr "Invoice No."
+
+msgid "plugins.generic.paymentStatus.pdf.receiptNumber"
+msgstr "Receipt No."
+
+msgid "plugins.generic.paymentStatus.pdf.issueDate"
+msgstr "Issue Date"
+
+msgid "plugins.generic.paymentStatus.pdf.paymentDate"
+msgstr "Payment Date"
+
+msgid "plugins.generic.paymentStatus.pdf.requestedDate"
+msgstr "Requested On"
+
+msgid "plugins.generic.paymentStatus.pdf.transactionRef"
+msgstr "Transaction Ref."
+
+msgid "plugins.generic.paymentStatus.pdf.documentDetails"
+msgstr "Document Details"
+
+msgid "plugins.generic.paymentStatus.pdf.description"
+msgstr "Fee Description"
+
+msgid "plugins.generic.paymentStatus.pdf.qty"
+msgstr "Qty"
+
+msgid "plugins.generic.paymentStatus.pdf.unitAmount"
+msgstr "Unit Price"
+
+msgid "plugins.generic.paymentStatus.pdf.subtotal"
+msgstr "Subtotal"
+
+msgid "plugins.generic.paymentStatus.pdf.waiverDiscount"
+msgstr "Waiver / Discount"
+
+msgid "plugins.generic.paymentStatus.pdf.totalDue"
+msgstr "Total Due"
+
+msgid "plugins.generic.paymentStatus.pdf.totalPaid"
+msgstr "Total Paid"
+
+msgid "plugins.generic.paymentStatus.pdf.totalCharged"
+msgstr "Total Charged"
+
+msgid "plugins.generic.paymentStatus.pdf.balanceDue"
+msgstr "Balance Due"
+
+msgid "plugins.generic.paymentStatus.pdf.paymentInstructions"
+msgstr "Payment Instructions"
+
+msgid "plugins.generic.paymentStatus.pdf.invoiceReferenceNote"
+msgstr "Please include Submission #{$submissionId} as your payment reference and upload your payment proof on the Payment Status page after transfer."
+
+msgid "plugins.generic.paymentStatus.pdf.verificationHeading"
+msgstr "Payment Verification"
+
+msgid "plugins.generic.paymentStatus.pdf.receiptNotice"
+msgstr "This official receipt confirms that the fee listed above has been received in full by {$journalName}. Electronically generated — no physical signature is required."
+
+msgid "plugins.generic.paymentStatus.pdf.waiverNotice"
+msgstr "This confirmation certifies that the fee listed above has been waived by {$journalName}. Electronically generated — no physical signature is required."
+
+msgid "plugins.generic.paymentStatus.analytics.kpisHeading"
+msgstr "Collection & Turnaround Metrics"
+
+msgid "plugins.generic.paymentStatus.analytics.collectionRate"
+msgstr "Collection Rate"
+
+msgid "plugins.generic.paymentStatus.analytics.waiverRate"
+msgstr "Waiver Rate"
+
+msgid "plugins.generic.paymentStatus.analytics.avgDaysToPay"
+msgstr "Average Time to Pay"
+
+msgid "plugins.generic.paymentStatus.analytics.pendingVolume"
+msgstr "Outstanding Pending"
+
+msgid "plugins.generic.paymentStatus.analytics.overdueCount"
+msgstr "Overdue Fees"
+
+msgid "plugins.generic.paymentStatus.analytics.byFeeType"
+msgstr "Breakdown by Fee Type"
+
+msgid "plugins.generic.paymentStatus.analytics.byMethod"
+msgstr "Breakdown by Payment Method"
+
+msgid "plugins.generic.paymentStatus.analytics.byMonth"
+msgstr "Recent Monthly Revenue"
+
+msgid "plugins.generic.paymentStatus.analytics.month"
+msgstr "Month"
+
+msgid "plugins.generic.paymentStatus.analytics.days"
+msgstr "{$days} days"
+
+msgid "plugins.generic.paymentStatus.settings.intlProviders"
+msgstr "Supported remittance / transfer providers (comma-separated)"
+
+msgid "plugins.generic.paymentStatus.settings.billingEmail"
+msgstr "Billing support email (optional; defaults to journal contact email)"
+
+msgid "plugins.generic.paymentStatus.settings.invalidBillingEmail"
+msgstr "Please enter a valid billing support email address."
+
+msgid "plugins.generic.paymentStatus.guidelines.stepsTitle"
+msgstr "How Payment & Verification Works"
+
+msgid "plugins.generic.paymentStatus.guidelines.step1Title"
+msgstr "1. Check Fee & Invoice"
+
+msgid "plugins.generic.paymentStatus.guidelines.step1Desc"
+msgstr "Review your submission ID and amount, or download a Pro-Forma Invoice PDF for your finance office."
+
+msgid "plugins.generic.paymentStatus.guidelines.step2Title"
+msgstr "2. Complete Payment"
+
+msgid "plugins.generic.paymentStatus.guidelines.step2Desc"
+msgstr "Pay via any configured method below and include your Submission ID in the transfer reference."
+
+msgid "plugins.generic.paymentStatus.guidelines.step3Title"
+msgstr "3. Upload Proof"
+
+msgid "plugins.generic.paymentStatus.guidelines.step3Desc"
+msgstr "Submit your payment receipt in Payment Records so the journal office can mark your fee as paid."
+
+msgid "plugins.generic.paymentStatus.guidelines.pendingHeading"
+msgstr "Your Pending Payments"
+
+msgid "plugins.generic.paymentStatus.guidelines.pendingNote"
+msgstr "Include the Submission ID when paying so our team can match your transfer quickly."
+
+msgid "plugins.generic.paymentStatus.guidelines.goToProof"
+msgstr "Go to Submit Proof"
+
+msgid "plugins.generic.paymentStatus.guidelines.copyRef"
+msgstr "Copy #{$id}"
+
+msgid "plugins.generic.paymentStatus.guidelines.copy"
+msgstr "Copy"
+
+msgid "plugins.generic.paymentStatus.guidelines.copied"
+msgstr "Copied"
+
+msgid "plugins.generic.paymentStatus.guidelines.copyAll"
+msgstr "Copy all details"
+
+msgid "plugins.generic.paymentStatus.guidelines.copyLink"
+msgstr "Copy payment link"
+
+msgid "plugins.generic.paymentStatus.guidelines.billingHeading"
+msgstr "Billing & Payment Support"
+
+msgid "plugins.generic.paymentStatus.guidelines.billingNote"
+msgstr "Need help with currency conversion, wire fees, or institutional invoicing? Contact the journal office:"
+
+msgid "plugins.generic.paymentStatus.guidelines.policyHeading"
+msgstr "Verification & Fee Waivers"
+
+msgid "plugins.generic.paymentStatus.guidelines.waiversEnabledNote"
+msgstr "Fee waiver requests are enabled for this journal. You can request a waiver from the Action menu on any pending fee in Payment Records."
+
+msgid "plugins.generic.paymentStatus.guidelines.waiversDisabledNote"
+msgstr "Self-service waiver requests are disabled for this journal. Contact the journal office directly for waiver inquiries."
+
+msgid "plugins.generic.paymentStatus.guidelines.proofFormatsNote"
+msgstr "Accepted proof formats: PDF, JPG, or PNG up to 10 MB."
+
+msgid "plugins.generic.paymentStatus.guidelines.cardsSupported"
+msgstr "Visa, Mastercard, American Express & PayPal"
+
+msgid "plugins.generic.paymentStatus.methods.addButton"
+msgstr "Add Payment Method"
+
+msgid "plugins.generic.paymentStatus.methods.editButton"
+msgstr "Edit"
+
+msgid "plugins.generic.paymentStatus.methods.deleteButton"
+msgstr "Delete"
+
+msgid "plugins.generic.paymentStatus.methods.addTitle"
+msgstr "Add Payment Method"
+
+msgid "plugins.generic.paymentStatus.methods.editTitle"
+msgstr "Edit Payment Method"
+
+msgid "plugins.generic.paymentStatus.methods.deleteConfirm"
+msgstr "Delete payment method \"{$title}\"? Authors will no longer see it on this page or on new invoices."
+
+msgid "plugins.generic.paymentStatus.methods.saved"
+msgstr "Payment method saved."
+
+msgid "plugins.generic.paymentStatus.methods.deleted"
+msgstr "Payment method deleted."
+
+msgid "plugins.generic.paymentStatus.methods.titleRequired"
+msgstr "Please enter a title for the payment method."
+
+msgid "plugins.generic.paymentStatus.methods.invalidUrl"
+msgstr "Please enter a valid http:// or https:// payment URL."
+
+msgid "plugins.generic.paymentStatus.methods.typeLabel"
+msgstr "Method Category"
+
+msgid "plugins.generic.paymentStatus.methods.typeBank"
+msgstr "Bank Transfer"
+
+msgid "plugins.generic.paymentStatus.methods.typeOnline"
+msgstr "Online Payment"
+
+msgid "plugins.generic.paymentStatus.methods.typeInternational"
+msgstr "International Transfer"
+
+msgid "plugins.generic.paymentStatus.methods.typeCustom"
+msgstr "Custom Method"
+
+msgid "plugins.generic.paymentStatus.methods.titleLabel"
+msgstr "Title"
+
+msgid "plugins.generic.paymentStatus.methods.titlePlaceholder"
+msgstr "e.g., Bank Transfer, Stripe Checkout, bKash Merchant"
+
+msgid "plugins.generic.paymentStatus.methods.badgeLabel"
+msgstr "Badge / Provider Pill (optional)"
+
+msgid "plugins.generic.paymentStatus.methods.badgePlaceholder"
+msgstr "e.g., PayPal, SWIFT, Instant"
+
+msgid "plugins.generic.paymentStatus.methods.subtitleLabel"
+msgstr "Description / Instructions (optional)"
+
+msgid "plugins.generic.paymentStatus.methods.subtitlePlaceholder"
+msgstr "Short note shown below the method title"
+
+msgid "plugins.generic.paymentStatus.methods.actionUrlLabel"
+msgstr "Payment Link URL (optional)"
+
+msgid "plugins.generic.paymentStatus.methods.actionUrlPlaceholder"
+msgstr "https://..."
+
+msgid "plugins.generic.paymentStatus.methods.actionLabelLabel"
+msgstr "Button Label (optional)"
+
+msgid "plugins.generic.paymentStatus.methods.actionLabelPlaceholder"
+msgstr "e.g., Pay Now, Pay or Share"
+
+msgid "plugins.generic.paymentStatus.methods.fieldsHeading"
+msgstr "Account / Reference Details"
+
+msgid "plugins.generic.paymentStatus.methods.addField"
+msgstr "+ Add Field"
+
+msgid "plugins.generic.paymentStatus.methods.removeField"
+msgstr "Remove"
+
+msgid "plugins.generic.paymentStatus.methods.fieldLabelPlaceholder"
+msgstr "Field label (e.g., Account Number)"
+
+msgid "plugins.generic.paymentStatus.methods.fieldValuePlaceholder"
+msgstr "Value (e.g., 2281510209229)"
+
+msgid "plugins.generic.paymentStatus.methods.fieldCopyable"
+msgstr "Copy button"
+
+msgid "plugins.generic.paymentStatus.methods.fieldMono"
+msgstr "Monospace"
+
+msgid "plugins.generic.paymentStatus.methods.save"
+msgstr "Save Payment Method"
+
+msgid "plugins.generic.paymentStatus.methods.saving"
+msgstr "Saving..."
